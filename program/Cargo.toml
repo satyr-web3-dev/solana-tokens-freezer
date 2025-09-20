@@ -1,0 +1,24 @@
+[package]
+name = "satyr-web3-dev-solana-tokens-freezer"
+version = "0.0.0"
+edition = "2021"
+readme = "./README.md"
+license-file = "../LICENSE"
+publish = false
+
+[package.metadata.solana]
+program-id = "8sQUKbBgqqQWQi2Aiymys8bQXrNwYeY2vMk8fQWVS2hg"
+program-dependencies = []
+account-dependencies = []
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[features]
+no-entrypoint = []
+cpi = ["no-entrypoint"]
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+anchor-lang = "0.31.0"
+solana-program = "~2.2"

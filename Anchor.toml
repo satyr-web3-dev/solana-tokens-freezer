@@ -1,0 +1,6 @@
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[programs.localnet]
+solana_tokens_freezer = "8sQUKbBgqqQWQi2Aiymys8bQXrNwYeY2vMk8fQWVS2hg"
